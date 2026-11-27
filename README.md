@@ -9,8 +9,7 @@ An automated fishing bot written in Python that catches fish for you so you can 
 ## Features
 
 * **Automated Fishing Loop:** Detects fishing cues and casts/reels automatically without your wrist filing for workers' compensation.
-* **Configurable Timing:** Adjust delays, reaction windows, and loop intervals to match your game or setup.
-* **Lightweight Python Script:** Easy to inspect, tweak, and run from a terminal.
+* **Lightweight Python Script:** Easy to inspect and run from a terminal.
 * **Roadmap Expansion:** Active work is underway to bring Linux and Android support to future releases.
 
 ---
@@ -29,8 +28,6 @@ An automated fishing bot written in Python that catches fish for you so you can 
 
 * **Python 3.10+** (recommended)
 * **Windows OS** (required for the current release)
-* Required Python dependencies (see `requirements.txt`)
-
 ---
 
 ## Installation
