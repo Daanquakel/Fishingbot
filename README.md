@@ -29,11 +29,3 @@ An automated fishing bot written in Python that catches fish for you so you can 
 * **Python 3.10+** (recommended)
 * **Windows OS** (required for the current release)
 ---
-
-## Installation
-
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/your-username/autofisher.git](https://github.com/your-username/autofisher.git)
-   cd autofisher
-   
