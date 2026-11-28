@@ -28,5 +28,5 @@ The bot looks at your screen and reacts to what it sees.
 2. Run `pip install mss opencv-python numpy pyautogui`
 3. Equip your fishing rod and stand at the water.
 4. Run `python fishingbot.py`
-5. Make sure you are in fullscreen mode.
+5. Make sure you are in fullscreen mode and also make sure u are not to far zoomed out.
 6. Press F5.
